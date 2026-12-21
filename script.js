@@ -1,0 +1,1 @@
+const toggle=document.getElementById('languageToggle');let lang='en';toggle.addEventListener('click',()=>{lang=lang==='en'?'bn':'en';document.documentElement.lang=lang;document.querySelectorAll('[data-en][data-bn]').forEach(el=>{el.innerHTML=el.dataset[lang]});toggle.textContent=lang==='en'?'বাংলা':'English';});document.getElementById('year').textContent=new Date().getFullYear();
